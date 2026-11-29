@@ -17,7 +17,7 @@ import { buildTables } from './tables.ts';
 import { solveCube } from './search.ts';
 
 /** Node budget for the main (at most 20 moves) attempt, per cube. */
-const BUDGET_MAIN = 35_000_000;
+const BUDGET_MAIN = 45_000_000;
 /** Node budget for the fallback (at most 22 moves) attempt, per cube. */
 const BUDGET_FALLBACK = 5_000_000;
 /** Stop improving a cube once a solution this short is found. */
