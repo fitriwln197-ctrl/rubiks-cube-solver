@@ -13,7 +13,7 @@ A deterministic two-phase (Kociemba) Rubik's Cube solver in TypeScript, written 
 - `search.ts` — the two-phase search: phase 1 drives the cube into the subgroup ⟨U, D, R2, F2, L2, B2⟩, phase 2 finishes inside it, with iterative deepening and pruning tables. It keeps the shortest solution found within a fixed **node** budget — never the wall clock — so two runs write identical bytes.
 - `main.ts` — the driver: up to 20 moves per cube first (35M node budget), falling back to 22 moves (5M nodes) so every cube is always answered.
 
-On the kit's practice set it scores about 660,000 of 1,000,000 (solutions of 16–20 moves; the house two-phase baseline scores 564,967).
+On the kit's practice set it scores 670,078 of 1,000,000 (solutions of 16–20 moves; the house two-phase baseline scores 564,967).
 
 ## Run it
 
